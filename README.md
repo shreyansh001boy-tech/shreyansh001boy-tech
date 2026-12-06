@@ -5,8 +5,7 @@
       <a href="https://github.com/shreyansh001boy-tech">GitHub</a> &nbsp;·&nbsp;
       <a href="https://experimentlab.in">ExperimentLab</a> &nbsp;·&nbsp;
       <a href="https://huggingface.co/shreyansh12183">Hugging Face (@shreyansh12183)</a> &nbsp;·&nbsp;
-      <a href="https://huggingface.co/Experimentlab">HF Org (@Experimentlab)</a> &nbsp;·&nbsp;
-      <a href="https://craftora.vercel.app">Craftora Live</a>
+      <a href="https://huggingface.co/Experimentlab">HF Org (@Experimentlab)</a>
     </sub>
   </p>
 </div>
@@ -17,26 +16,19 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
   <a href="https://github.com/shreyansh001boy-tech/vigyan-sovereign-benchmark">
     <img src="./assets/card-benchmark.svg" width="100%" alt="vigyan-sovereign-benchmark" />
   </a>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
   <a href="https://github.com/shreyansh001boy-tech/vigyan-stem-eval-showcase">
     <img src="./assets/card-stem-eval.svg" width="100%" alt="vigyan-stem-eval-showcase" />
   </a>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
   <a href="https://github.com/shreyansh001boy-tech/vigyan-ai-journey-docs">
     <img src="./assets/card-journey-docs.svg" width="100%" alt="vigyan-ai-journey-docs" />
-  </a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/shreyansh001boy-tech/craftora">
-    <img src="./assets/card-craftora.svg" width="100%" alt="craftora" />
   </a>
 </td>
 </tr>
