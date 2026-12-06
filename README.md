@@ -1,12 +1,10 @@
 <div align="center">
   <img src="./assets/hero-hud.svg" width="100%" alt="Shreyansh Singh — Founding AI Systems Architect" />
-  <p>
-    <sub>
-      <a href="https://github.com/shreyansh001boy-tech">GitHub</a> &nbsp;·&nbsp;
-      <a href="https://experimentlab.in">ExperimentLab</a> &nbsp;·&nbsp;
-      <a href="https://huggingface.co/shreyansh12183">Hugging Face (@shreyansh12183)</a> &nbsp;·&nbsp;
-      <a href="https://huggingface.co/Experimentlab">HF Org (@Experimentlab)</a>
-    </sub>
+  <p align="center">
+    <a href="https://github.com/shreyansh001boy-tech"><img src="./assets/btn-github.svg" height="38" alt="GitHub" /></a>&nbsp;&nbsp;
+    <a href="https://experimentlab.in"><img src="./assets/btn-website.svg" height="38" alt="ExperimentLab" /></a>&nbsp;&nbsp;
+    <a href="https://huggingface.co/shreyansh12183"><img src="./assets/btn-huggingface.svg" height="38" alt="Hugging Face" /></a>&nbsp;&nbsp;
+    <a href="https://huggingface.co/Experimentlab"><img src="./assets/btn-hforg.svg" height="38" alt="HF Org" /></a>
   </p>
 </div>
 
