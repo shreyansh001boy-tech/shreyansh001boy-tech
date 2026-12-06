@@ -1,67 +1,120 @@
-# Shreyansh Singh (`@shreyansh001boy-tech`)
+<div align="center">
 
-### Founder & Chief AI Systems Architect @ [ExperimentLab.in](https://experimentlab.in)
-**Creator of the 62-Model Vigyan Sovereign SLM Fleet · BITS Pilani Alumnus**
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · shreyansh001boy-tech</sub></p>
+<h1>Shreyansh Singh</h1>
+<h2>Founding AI Systems Architect</h2>
+<p>Founder @ ExperimentLab | Building Domain-Adapted Foundation Models &amp; SLMs | BITS Pilani</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in BITS Pilani / Varanasi, India · Building at ExperimentLab</sub></p>
+<p>
+  <a href="https://github.com/shreyansh001boy-tech">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://experimentlab.in">Website</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/shreyansh12183">Hugging Face (@shreyansh12183)</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/Experimentlab">HF Org (@Experimentlab)</a>
+</p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/299462069?u=d15fc0d6e08770522c69f1fa90d6fb789fce81c9&amp;v=4" width="180" alt="Shreyansh Singh GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-```text
-Sovereign SLMs  ·  Air-Gapped Formal Verification  ·  Ternary 1.58-Bit QAT  ·  Symbolic Math
-```
+<h2>What teams can evaluate quickly</h2>
 
-[![Website](https://img.shields.io/badge/Website-experimentlab.in-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://experimentlab.in)
-[![Hugging Face](https://img.shields.io/badge/HuggingFace-@shreyansh12183-ffd21e?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/shreyansh12183)
-[![HF Org](https://img.shields.io/badge/Organization-@Experimentlab-7c3aed?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/Experimentlab)
-[![Email](https://img.shields.io/badge/Contact-support@experimentlab.in-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:support@experimentlab.in)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Founding AI Systems Architect · Python · TypeScript · TeX</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 1 star</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>212 contributions · 45 active days</p></td>
+</tr>
+</table>
 
----
+<h2>Proof at a glance</h2>
 
-## ⚡ What I Build
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Star</sub></td>
+<td width="25%" align="center"><strong>212</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>10</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-I design and train **domain-specialized Small Language Models (SLMs)**, **Sparse Mixture-of-Experts (MoE)**, and **formal verification engines** built for air-gapped, zero-egress enterprise deployment:
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-stats-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-stats-1&amp;mode=dark" width="100%" alt="Shreyansh Singh GitHub proof metrics" />
+</picture>
+</p>
 
-* **[Vigyan Pro Workstation](https://github.com/shreyansh001boy-tech/vigyan_ai)**: Desktop GUI and headless CI/CD mathematical firewall. Automatically checks code, circuits, and derivations with **Z3 (SMT)** and **SymEngine (CAS)** to issue tamper-proof cryptographic verification receipts (`.rcpt`).
-* **Vigyan Foundation Fleet (62 Models)**: Specialized SLMs across **Silicon RTL/EDA**, **PhD Pure Mathematics**, **Biochemistry**, and **Indian Statutory Law (Vidhi AI / BNS 2023)**.
-* **1.58-Bit Ternary BitNet Architectures**: Quantization-Aware Training (QAT) eliminating floating-point matrix multiplication in favor of integer addition on edge CPUs and NPUs.
-* **Data Curation & Refineries**: 29 curated pre-training and alignment corpora, including 500k+ sample Indic/Hinglish STEM datasets and in-process **LanceDB** vector vaults.
+<h2>Selected work</h2>
 
----
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shreyansh001boy-tech/vigyan-sovereign-benchmark">vigyan-sovereign-benchmark</a></h3>
+<p>Vigyan Sovereign Benchmark Suite: 500-Question Empirical STEM &amp; Silicon Verilog AST Evaluation Harness with Deterministic Chief Judge.</p>
+<p><sub>Python · AST · SymPy · Verilog · ⭐ 0</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shreyansh001boy-tech/vigyan-stem-eval-showcase">vigyan-stem-eval-showcase</a></h3>
+<p>Empirical Neuro-Symbolic STEM Benchmark Evaluation &amp; Architectural Showcase (SymPy AST Engine + KùzuDB GraphRAG).</p>
+<p><sub>Python · Neuro-Symbolic · GraphRAG · ⭐ 0</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shreyansh001boy-tech/vigyan-ai-journey-docs">vigyan-ai-journey-docs</a></h3>
+<p>10-Chapter Technical Architecture &amp; Engineering Whitepapers for Sovereign STEM SLMs &amp; MoEs.</p>
+<p><sub>TeX · SLM · MoE · System Architecture · ⭐ 0</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/shreyansh001boy-tech/craftora">craftora</a></h3>
+<p>Professional browser-only design studio. No backend, no signup, no cost. Built with React 19, Fabric.js 6, Tailwind v4 &amp; Framer Motion — product &amp; UI engineering proof.</p>
+<p><sub>TypeScript · <a href="https://craftora.vercel.app">Live Demo</a> · ⭐ 0</sub></p>
+</td>
+</tr>
+</table>
 
-## 🛠️ Core Engineering Stack
+<h2>Technical toolkit</h2>
 
-```text
-Languages:     Python 3.12+, C++20, Rust, SystemVerilog, SQL, Svelte 5 / TypeScript
-Architectures: OLMo-2 / OLMo-3 (Dolma 3 Lineage), Qwen 2.5, DeepSeek-R1 Distill, MoE
-Solvers & Math:SymEngine (C++), SymPy (CAS), Z3 (SMT Solver), Pint (Dimensional Analysis)
-Local Engines: llama.cpp, GGUF Quantization (Q4_K_M, Q8_0), ONNX Runtime, BitNet
-Data Vaults:   LanceDB (Embedded Serverless Vector DB), DuckDB (BM25 Inverted Index)
-```
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-stack-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-stack-1&amp;mode=dark" width="100%" alt="Shreyansh Singh technology stack" />
+</picture>
+</p>
 
----
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>57% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>34% of public code</sub></td>
+<td width="20%" align="center"><strong>TeX</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
 
-## 🏛️ Flagship Research & Foundation Models
+<h2>Consistency signal</h2>
 
-| Model | Architecture | Core Benchmark | Footprint | Target Domain |
-| :--- | :--- | :---: | :---: | :--- |
-| **[Vigyan 7B Quad-Master](https://huggingface.co/shreyansh12183/vigyan-olmo2-7b-quad-master)** | OLMo-2 7B (SLERP Fusion) | **76.8% MATH Level 5** | 4.26 GB (`Q4_K_M`) | Silicon RTL, Pure Math, BioMed, Astro |
-| **[Vidhi AI 7B Instruct](https://huggingface.co/shreyansh12183/Vidhi-AI-Instruct)** | Qwen2.5-7B | **88.2% BNS 2023 Match** | 4.50 GB (`4-bit NF4`) | Bharatiya Nyaya Sanhita (Legal / Regulatory) |
-| **[Vigyan OLMoE 1B-7B DPO](https://huggingface.co/shreyansh12183/vigyan-olmoe-1b-7b-dpo-masterpiece)** | Dynamic Top-2 Sparse MoE | **1.3B Active Params** | 4.02 GB (`Q4_K_M`) | High-Efficiency Edge Inference |
-| **[Vigyan-AI-32B](https://huggingface.co/shreyansh12183/Vigyan-AI-32B)** | OLMo-2 32B Dense | Deep Scientific Deduction | Datacenter Class | Large-Scale Enterprise Reasoning |
-| **[vigyan-3b-1.58bit-qat](https://huggingface.co/shreyansh12183/vigyan-3b-1.58bit-qat)** | BitNet 1.58-Bit Ternary | Zero-Watt Edge Execution | Sub-2GB RAM | CPU/NPU Additive Reasoning |
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=dark" width="100%" alt="Shreyansh Singh contribution activity" />
+</picture>
+</p>
 
----
+<hr />
 
-## 💼 Enterprise Offerings via ExperimentLab
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/shreyansh001boy-tech">GitHub</a><br /><a href="https://experimentlab.in">Website</a><br /><a href="https://huggingface.co/shreyansh12183">Hugging Face</a><br /><a href="https://huggingface.co/Experimentlab">HF Org</a></td>
+</tr>
+</table>
 
-Through **[ExperimentLab.in](https://experimentlab.in)**, I provide sovereign B2B solutions to regulated organizations:
-
-1. **Commercial Model Licensing**: Turnkey GGUF weights + pre-indexed LanceDB RAG Knowledge Packs (`.pack`) with commercial indemnification.
-2. **Sovereign Fine-Tuning Sprints**: 4-Week clean-room SFT/DPO on your internal GPU cluster with zero network egress.
-3. **Benchmark & Evaluation as a Service**: Rigorous independent mathematical auditing using formal CAS/SMT solvers.
-4. **Annual Maintenance & Statutory Retainers**: Quarterly model refreshes and regulatory compliance re-certification.
-
----
-
-## 📬 Contact & Inquiries
-
-* **Enterprise & Licensing:** `support@experimentlab.in`
-* **Direct Engineering Consultation:** `shreyansh@experimentlab.in`
-* **Company Website:** [experimentlab.in](https://experimentlab.in)
+<p align="center"><sub>Shreyansh Singh · Founding AI Systems Architect @ ExperimentLab</sub></p>
