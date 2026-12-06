@@ -1,23 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" fill="none">
   <defs>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.22"/>
+    <linearGradient id="calmWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.10"/>
     </linearGradient>
   </defs>
-  <path fill="url(#waveGrad)">
-    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
-      M0,45 C300,85 900,5 1200,45 L1200,90 L0,90 Z;
-      M0,45 C300,5 900,85 1200,45 L1200,90 L0,90 Z;
-      M0,45 C300,85 900,5 1200,45 L1200,90 L0,90 Z
-    "/>
-  </path>
-  <path fill="url(#waveGrad)" opacity="0.7">
-    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="
-      M0,55 C350,15 850,80 1200,40 L1200,90 L0,90 Z;
-      M0,40 C350,80 850,15 1200,55 L1200,90 L0,90 Z;
-      M0,55 C350,15 850,80 1200,40 L1200,90 L0,90 Z
+  <path fill="url(#calmWave)">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite" values="
+      M0,38 C320,62 880,14 1200,38 L1200,72 L0,72 Z;
+      M0,38 C320,14 880,62 1200,38 L1200,72 L0,72 Z;
+      M0,38 C320,62 880,14 1200,38 L1200,72 L0,72 Z
     "/>
   </path>
 </svg>
