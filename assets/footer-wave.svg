@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" fill="none">
   <defs>
     <linearGradient id="calmWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.10"/>
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.10"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#f97316" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
     </linearGradient>
   </defs>
   <path fill="url(#calmWave)">
     <animate attributeName="d" dur="12s" repeatCount="indefinite" values="
-      M0,38 C320,62 880,14 1200,38 L1200,72 L0,72 Z;
-      M0,38 C320,14 880,62 1200,38 L1200,72 L0,72 Z;
-      M0,38 C320,62 880,14 1200,38 L1200,72 L0,72 Z
+      M0,42 C320,68 880,16 1200,42 L1200,80 L0,80 Z;
+      M0,42 C320,16 880,68 1200,42 L1200,80 L0,80 Z;
+      M0,42 C320,68 880,16 1200,42 L1200,80 L0,80 Z
     "/>
   </path>
 </svg>

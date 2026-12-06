@@ -1,67 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" fill="none">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="60%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="55%" stop-color="#0a0a0c"/>
+      <stop offset="100%" stop-color="#050507"/>
     </linearGradient>
     <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18"/>
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#f97316" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.14"/>
     </linearGradient>
-    <radialGradient id="ambient" cx="85%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.12"/>
-      <stop offset="60%" stop-color="#7dd3fc" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="ambient" cx="86%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="218" rx="14" fill="url(#bgGrad)" stroke="url(#borderGlow)" stroke-width="1"/>
-  <rect x="1" y="1" width="1198" height="218" rx="14" fill="url(#ambient)"/>
+  <rect x="1" y="1" width="1198" height="268" rx="16" fill="url(#bgGrad)" stroke="url(#borderGlow)" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="268" rx="16" fill="url(#ambient)"/>
 
-  <!-- Subtle HUD corner ticks -->
-  <path d="M20 34 V20 H34" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.2"/>
-  <path d="M1180 34 V20 H1166" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2"/>
-  <path d="M20 186 V200 H34" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.2"/>
-  <path d="M1180 186 V200 H1166" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <!-- Minimal HUD corner ticks -->
+  <path d="M24 42 V24 H42" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.3"/>
+  <path d="M1176 42 V24 H1158" stroke="#f97316" stroke-opacity="0.55" stroke-width="1.3"/>
+  <path d="M24 228 V246 H42" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.3"/>
+  <path d="M1176 228 V246 H1158" stroke="#f97316" stroke-opacity="0.55" stroke-width="1.3"/>
 
   <!-- Calm telemetry label -->
-  <circle cx="52" cy="54" r="3.5" fill="#7dd3fc">
-    <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4.5s" repeatCount="indefinite"/>
+  <circle cx="58" cy="64" r="4" fill="#f97316">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="4.5s" repeatCount="indefinite"/>
   </circle>
-  <text x="66" y="58" fill="#7dd3fc" fill-opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2">
+  <text x="74" y="69" fill="#e4e4e7" fill-opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="2.2">
     SIGNAL // EXPERIMENTLAB · BITS PILANI
   </text>
 
   <!-- Main identity -->
-  <text x="48" y="106" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">
+  <text x="54" y="128" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.6">
     Shreyansh Singh
   </text>
-  <text x="48" y="138" fill="#a5b4fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500">
+  <text x="54" y="166" fill="#f97316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" letter-spacing="0.2">
     Founding AI Systems Architect
   </text>
-  <text x="48" y="172" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">
+  <text x="54" y="206" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">
     Domain-Adapted Foundation Models &amp; SLMs · Neuro-Symbolic Evals · Product Engineering
   </text>
 
   <!-- Slow orbital rings on the right -->
-  <g transform="translate(1035, 110)">
-    <circle cx="0" cy="0" r="68" stroke="#7dd3fc" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+  <g transform="translate(1020, 135)">
+    <circle cx="0" cy="0" r="82" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="38s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="0" cy="0" r="48" stroke="#818cf8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="28 14">
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="24s" repeatCount="indefinite"/>
+    <circle cx="0" cy="0" r="58" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="32 16">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="26s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="0" cy="0" r="24" stroke="#7dd3fc" stroke-opacity="0.25" stroke-width="1">
-      <animate attributeName="r" values="22;27;22" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="stroke-opacity" values="0.18;0.45;0.18" dur="6s" repeatCount="indefinite"/>
+    <circle cx="0" cy="0" r="30" stroke="#f97316" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="27;33;27" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.2;0.55;0.2" dur="6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="0" cy="0" r="4" fill="#7dd3fc" fill-opacity="0.9">
+    <circle cx="0" cy="0" r="5" fill="#f97316" fill-opacity="0.95">
       <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="68" cy="0" r="2.5" fill="#7dd3fc" fill-opacity="0.8">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+    <circle cx="82" cy="0" r="3" fill="#ffffff" fill-opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="38s" repeatCount="indefinite"/>
     </circle>
   </g>
 </svg>
