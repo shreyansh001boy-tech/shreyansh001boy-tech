@@ -1,57 +1,23 @@
-<div align="center">
-  <img src="./assets/hero-hud.svg" width="100%" alt="Shreyansh Singh — Founding AI Systems Architect" />
-  <p align="center">
-    <a href="https://github.com/shreyansh001boy-tech"><img src="./assets/btn-github.svg" height="38" alt="GitHub" /></a>&nbsp;&nbsp;
-    <a href="https://experimentlab.in"><img src="./assets/btn-website.svg" height="38" alt="ExperimentLab" /></a>&nbsp;&nbsp;
-    <a href="https://huggingface.co/shreyansh12183"><img src="./assets/btn-huggingface.svg" height="38" alt="Hugging Face" /></a>&nbsp;&nbsp;
-    <a href="https://huggingface.co/Experimentlab"><img src="./assets/btn-hforg.svg" height="38" alt="HF Org" /></a>
-  </p>
-</div>
+# Experimentlab · Shreyansh Singh
 
-<p align="center"><img src="./assets/divider-wave.svg" width="100%" alt="" /></p>
+> **"We make open models work on your data, and we prove it works."**
 
-<h2>Selected work</h2>
+Independent AI Evaluation, Safety Red-Teaming & Private Domain Model Lab serving **India & Europe**.
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-  <a href="https://github.com/shreyansh001boy-tech/vigyan-sovereign-benchmark">
-    <img src="./assets/card-benchmark.svg" width="100%" alt="vigyan-sovereign-benchmark" />
-  </a>
-</td>
-<td width="33%" valign="top">
-  <a href="https://github.com/shreyansh001boy-tech/vigyan-stem-eval-showcase">
-    <img src="./assets/card-stem-eval.svg" width="100%" alt="vigyan-stem-eval-showcase" />
-  </a>
-</td>
-<td width="33%" valign="top">
-  <a href="https://github.com/shreyansh001boy-tech/vigyan-ai-journey-docs">
-    <img src="./assets/card-journey-docs.svg" width="100%" alt="vigyan-ai-journey-docs" />
-  </a>
-</td>
-</tr>
-</table>
+---
 
-<p align="center"><img src="./assets/divider-wave.svg" width="100%" alt="" /></p>
+### What We Build & Offer
 
-<h2>Telemetry</h2>
+1. **`Tarkbench Proof`** — Fixed-scope **10-Day AI Audit** (`200–300` adversarial domain cases, Hinglish/multilingual safety, tool-call reliability, & SHA-256 compliance evidence for DPDP / EU AI Act).
+2. **`Tarkbench Fit`** — Private open-model fine-tuning (`QLoRA`, `DPO`, `CPT`, GGUF/quantization) inside your Cloud VPC or isolated GPUs, plus **`Model Care`** monthly maintenance.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-stats-1&amp;mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-stats-1&amp;mode=dark" width="100%" alt="Shreyansh Singh GitHub proof metrics" />
-</picture>
-</p>
+*We also partner with **IT & AI Agencies** in India and Europe as a silent white-label ML & evaluation bench.*
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=shreyansh001boy-tech&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299462069%3Fu%3Dd15fc0d6e08770522c69f1fa90d6fb789fce81c9%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=dark" width="100%" alt="Shreyansh Singh contribution activity" />
-</picture>
-</p>
+---
 
-<p align="center"><img src="./assets/footer-wave.svg" width="100%" alt="" /></p>
+### Public Proof & Open-Source Tooling
 
-<div align="center">
-  <p><sub>Shreyansh Singh · Founding AI Systems Architect @ ExperimentLab · BITS Pilani / Varanasi, India</sub></p>
-</div>
+- **Starter Evaluation CLI:** [`tarkbench`](https://github.com/shreyansh001boy-tech/tarkbench) — Run 12 starter Hinglish safety, prompt-injection, and structured JSON checks in 60 seconds.
+- **Hugging Face Lab:** [`huggingface.co/Experimentlab`](https://huggingface.co/Experimentlab) — Open-weight domain models, quantization artifacts (`GGUF`), and evaluation datasets.
+- **Website (India):** [`experimentlab.in`](https://experimentlab.in) · `support@experimentlab.in`
+- **Website (EU):** [`eu.experimentlab.dev`](https://eu.experimentlab.dev) · `eu@experimentlab.dev`
