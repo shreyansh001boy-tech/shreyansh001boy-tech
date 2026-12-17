@@ -18,6 +18,7 @@ Independent AI Evaluation, Safety Red-Teaming & Private Domain Model Lab serving
 ### Public Proof & Links
 
 - **Website:** [`experimentlab.in`](https://experimentlab.in) · `support@experimentlab.in`
+- **Offline Workstations:** [`Vigyan-workstation`](https://github.com/Vigyan-workstation) ([Vigyan Pro](https://github.com/Vigyan-workstation/vigyan-pro) · [ChakraSat AI](https://github.com/Vigyan-workstation/chakrasat-ai))
 - **Starter Evaluation CLI:** [`shreyansh001boy-tech/tarkbench`](https://github.com/shreyansh001boy-tech/tarkbench)
 - **Hugging Face (Org):** [`huggingface.co/Experimentlab`](https://huggingface.co/Experimentlab)
 - **Hugging Face (Research):** [`huggingface.co/shreyansh12183`](https://huggingface.co/shreyansh12183)
